@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environment
+.venv/
+.env
+.python-version
+
+# Logs
+logs/
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# Others
+*.log
+*.lock
